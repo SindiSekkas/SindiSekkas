@@ -1,18 +1,16 @@
+### Hi, I'm Sindi 👋
 
+Backend developer based in Klaipėda, Lithuania. I build the parts that run out
+of sight — APIs, data models, and the logic underneath them, mostly in Python.
+Away from the server I model in CAD and put microcontrollers into things that
+needs to think a little.
 
-👨‍💻 RTU student | Engineer by passion, programmer by necessity  
-🔧 Love soldering, microcontrollers, and 3D printing  
-🐱 Built a cat feeder, but my cat still demands food manually  
-💡 If something is too complex, I’ll find a way to simplify it  
-🚗 Honda Civic owner—sometimes it squeaks, but I still love it.
+**Python · FastAPI · TypeScript · Microcontrollers · CAD / 3D printing**
 
-## ⚡ Fun facts about me:
-- 🛠️ I enjoy fixing things that aren’t necessarily broken  
-- 🏗️ My projects often start simple but evolve into *why did I even start this?*  
-- 🤖 Currently tinkering with AI, IoT, and automation  
-- ☕ Powered by coffee, but my cat thinks I'm just his servant
+Most of what I build lives in private repos. I like the problems where the
+answer turns out simpler than the setup suggested, and I'd rather ship
+something small that works than something clever that almost does.
 
-## 📫 How to reach me:
-📩 **Telegram:** [Click](https://t.me/sindisekkas)  
+📩 **Telegram:** [@sindisekkas](https://t.me/sindisekkas)
 
-- *"Best startup idea? The one that can be simplified."*
+> *"Best startup idea? The one that can be simplified."*
